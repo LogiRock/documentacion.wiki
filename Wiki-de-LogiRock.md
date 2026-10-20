@@ -23,13 +23,3 @@ Podés navegar usando el menú lateral izquierdo, o acceder directamente a nuest
 ## 💡 Nuestra Regla de Oro
 
 > *"Actualizar la rama `developer` siempre antes de empezar a programar y realizar un pull previo justo antes de subir los cambios para evitar conflictos."*
-
----
-<div align="center">
-  <b>🚀 LogiRock | Shipment Microservice</b> <br>
-  <i>Sistema de Gestión Logística - Documentación Oficial</i> <br><br>
-  👥 <b>Equipo:</b> Maximiliano Flores • José Fernández • Florencia Fuentes <br>
-  <br>
-  <a href="Home">🏠 Inicio</a> &nbsp; • &nbsp; 
-  <a href="#top">⬆️ Volver Arriba</a>
-</div>
