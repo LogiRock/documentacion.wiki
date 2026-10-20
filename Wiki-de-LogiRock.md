@@ -10,7 +10,7 @@ Aquí mantendremos un registro detallado y persistente de todas las decisiones t
 
 Podés navegar usando el menú lateral izquierdo, o acceder directamente a nuestras secciones clave desde aquí:
 
-*   🤝 **[Acuerdos Iniciales](Acuerdos-Iniciales):** Reglas de convivencia del equipo, flujo de trabajo en GitHub y manejo de ramas.
+*   🤝 **[Acuerdos Iniciales de LogiRock](Acuerdos-Iniciales):** Reglas de convivencia del equipo, flujo de trabajo en GitHub y manejo de ramas.
 *   📚 **[Estándares de Código](Estandares-de-Codigo):** Nuestra guía de estilo estricta (uso exclusivo de Javadocs, prohibición de *inline comments*).
 *   🛠️ **[Stack Tecnológico](Stack-Tecnologico):** Detalle de las tecnologías elegidas (Java 25, Spring Boot 3.x, MySQL 8).
 *   🏛️ **[Arquitectura y Dominio](Arquitectura-y-Dominio):** Modelado de entidades, Value Objects, uso de UUID y auditoría.
