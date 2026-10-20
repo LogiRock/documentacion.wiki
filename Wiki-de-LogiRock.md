@@ -1,6 +1,6 @@
 # 🏠 Bienvenido a la Wiki de LogiRock
 
-¡Hola equipo! Este es el espacio centralizado de documentación para nuestro **Microservicio de Logística (Shipment Service)**. 
+¡Hola equipo! Este es el espacio centralizado de documentación para nuestro **Trabajo Final de Programación de Desarrollo de Arquitecturas Avanzadas de Software**. 
 
 Aquí mantendremos un registro detallado y persistente de todas las decisiones técnicas, procesos de desarrollo y retrospectivas de cada Sprint. El objetivo de esta wiki es tener nuestra base de conocimiento estructurada para respaldar todo el código que subimos al repositorio principal.
 
