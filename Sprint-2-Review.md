@@ -1,6 +1,4 @@
-# Sprint 2 Review
-
-## 1. Evolución Tecnológica y Orquestación
+# 1. Evolución Tecnológica y Orquestación
 Durante este ciclo logramos implementar hitos técnicos avanzados y críticos para la arquitectura, como la contenedorización multi-stage, la orquestación centralizada con Docker Compose y la securización de credenciales a través del Config Server y archivos .env. Si bien la base técnica que construimos en el Sprint 1 nos permitió avanzar, la integración de estos nuevos componentes demandó un nivel de atención y esfuerzo considerable.
 
 ## 2. Carga de Trabajo y Distribución
